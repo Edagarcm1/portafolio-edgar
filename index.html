@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Edgar — Portafolio de Evidencias</title>
+  <meta name="description" content="Portafolio de evidencias de Edgar: proyectos, habilidades y contacto."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧩</text></svg>">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a href="#inicio" class="brand">Edgar<span>.</span></a>
+      <button class="nav-toggle" aria-label="Abrir menú"><i class="ri-menu-3-line"></i></button>
+      <ul class="nav-links">
+        <li><a href="#inicio" class="active">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><button id="themeToggle" class="ghost" aria-label="Cambiar tema"><i class="ri-moon-line"></i></button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="badge">Portafolio de Evidencias</div>
+        <h1>Hola, soy <span class="accent">Edgar</span><br/>Desarrollador python jr en Grupo TI México </h1>
+        <p>Actualmente soy estudiante de Ingeniería en Desarrollo y Gestión de Software y trabajo en Grupo TI México.  
+En este portafolio muestro mis proyectos, prácticas y logros en automatización con Python, gobernanza del dato, visualización de información (Grafana y Power BI) y orquestación de procesos con Airflow.</p>
+        <div class="hero-cta">
+          <a href="#proyectos" class="btn">Ver proyectos</a>
+          <a href="#contacto" class="btn ghost">Contactar</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-ring">
+          <img src="mi-foto.JPG" alt="Foto de Edgar"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="section">
+    <div class="container">
+      <h2 class="section-title">Sobre mí</h2>
+      <div class="about-grid">
+        <p>
+          Soy desarrollador orientado a datos con experiencia en Python, SQL y herramientas Microsoft.
+          Llevo 2 años en Grupo TI México creando documentación de procesos, automatizando tareas con Python,
+          diseñando sitios en SharePoint con interactividad en Power Apps y construyendo paneles de monitoreo en Grafana y Power BI.
+          Actualmente desarrollo DAGs en Airflow para orquestar pipelines de información.
+        </p>
+        <ul class="about-list">
+          <li><i class="ri-graduation-cap-line"></i> Ingeniería en Desarrollo y Gestión de Software</li>
+          <li><i class="ri-code-box-line"></i> Python, SQL, Power BI, Grafana, Airflow</li>
+          <li><i class="ri-microsoft-line"></i> SharePoint, Power Apps</li>
+          <li><i class="ri-git-branch-line"></i> Git, metodologías ágiles</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="habilidades" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Habilidades</h2>
+      <div class="skills-grid">
+        <div class="card skill">
+          <i class="ri-smartphone-line"></i>
+          <h3>Automatización</h3>
+          <p>Python para ETL, scripts de correo, shell en Linux</p>
+        </div>
+        <div class="card skill">
+          <i class="ri-layout-masonry-line"></i>
+          <h3>Datos & Visualización</h3>
+          <p>SQL, Power BI, Grafana, KPIs y dashboards</p>
+        </div>
+        <div class="card skill">
+          <i class="ri-database-2-line"></i>
+          <h3>Orquestación</h3>
+          <p>Apache Airflow: DAGs y dependencias</p>
+        </div>
+        <div class="card skill">
+          <i class="ri-team-line"></i>
+          <h3>Gobernanza</h3>
+          <p>SharePoint + Power Apps, documentación</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyectos" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Proyectos y Evidencias</h2>
+        <div class="filters">
+          <button class="chip active" data-filter="all">Todo</button>
+          <button class="chip" data-filter="academico">Académico</button>
+          <button class="chip" data-filter="profesional">Profesional</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="card project" data-tags="academico">
+          <div class="project-thumb">
+            <img src="https://grafana.com/media/oss/grafana-oss-meta.png" alt="Panel básico en Grafana">
+            <button class="zoom" data-gallery='["https://grafana.com/media/oss/grafana-oss-meta.png","https://grafana.com/media/oss/grafana-oss-meta.png"]'><i class="ri-zoom-in-line"></i></button>
+          </div>
+          <div class="project-body">
+            <h3>Monitoreo básico en Grafana (Estadía)</h3>
+            <p class="muted">Entrega académica de un panel con consultas SQL para evidenciar aprendizaje.</p>
+            <ul class="meta">
+              <li><i class="ri-tools-line"></i> Grafana, SQL</li>
+              <li><i class="ri-user-3-line"></i> Rol: Diseño de panel</li>
+              <li><i class="ri-calendar-line"></i> 2024</li>
+            </ul>
+            <details class="evidence">
+              <summary>Ver evidencias</summary>
+              <ul>
+                <li>Objetivo: mostrar uso de Grafana + SQL</li>
+                <li>Alcance: panel y consultas básicas</li>
+                <li>Resultados: entrega académica validada</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="card project" data-tags="profesional">
+          <div class="project-thumb">
+            <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/sharepoint-studio-shoot-968306_tbmnl_en-us?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=832&hei=468&qlt=100&fit=constrain" alt="Sitio de gobernanza en SharePoint">
+            <button class="zoom" data-gallery='["https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/sharepoint-studio-shoot-968306_tbmnl_en-us?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=832&hei=468&qlt=100&fit=constrain","https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/sharepoint-studio-shoot-968306_tbmnl_en-us?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=832&hei=468&qlt=100&fit=constrain"]'><i class="ri-zoom-in-line"></i></button>
+          </div>
+          <div class="project-body">
+            <h3>Gobernanza del Dato en SharePoint (Power Apps)</h3>
+            <p class="muted">Sitio centralizado con interactividad para flujos y lineamientos (referencia DMBOK).</p>
+            <ul class="meta">
+              <li><i class="ri-tools-line"></i> SharePoint, Power Apps</li>
+              <li><i class="ri-user-3-line"></i> Rol: Diseño y estructuración</li>
+              <li><i class="ri-calendar-line"></i> 2024</li>
+            </ul>
+            <details class="evidence">
+              <summary>Ver evidencias</summary>
+              <ul>
+                <li>Objetivo: centralizar lineamientos y equipos</li>
+                <li>Alcance: secciones, flujos interactivos</li>
+                <li>Resultados: mejor trazabilidad y acceso</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="card project" data-tags="profesional">
+          <div class="project-thumb">
+            <img src="https://www.bujarra.com/wp-content/uploads/2022/10/JSON-API-Grafana-00.png?v=1665435450" alt="Dashboards avanzados en Grafana">
+            <button class="zoom" data-gallery='["https://www.bujarra.com/wp-content/uploads/2022/10/JSON-API-Grafana-00.png?v=1665435450","https://www.bujarra.com/wp-content/uploads/2022/10/JSON-API-Grafana-00.png?v=1665435450"]'><i class="ri-zoom-in-line"></i></button>
+          </div>
+          <div class="project-body">
+            <h3>Grafana Avanzado: extractores Python + SQL + Linux</h3>
+            <p class="muted">Dashboards en tiempo real a partir de extractores y consultas específicas.</p>
+            <ul class="meta">
+              <li><i class="ri-tools-line"></i> Python, SQL, Grafana, Shell</li>
+              <li><i class="ri-user-3-line"></i> Rol: Extractores y paneles</li>
+              <li><i class="ri-calendar-line"></i> 2024</li>
+            </ul>
+            <details class="evidence">
+              <summary>Ver evidencias</summary>
+              <ul>
+                <li>Objetivo: monitoreo en tiempo real</li>
+                <li>Alcance: conexiones, ETL en Python, KPIs</li>
+                <li>Resultados: soporte a decisiones del equipo</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="card project" data-tags="profesional">
+          <div class="project-thumb">
+            <img src="https://www.ceupe.com/images/easyblog_articles/4284/b2ap3_amp_automatizacin-de-procesos.png" alt="Power BI y automatización de correos">
+            <button class="zoom" data-gallery='["https://www.ceupe.com/images/easyblog_articles/4284/b2ap3_amp_automatizacin-de-procesos.png","https://www.ceupe.com/images/easyblog_articles/4284/b2ap3_amp_automatizacin-de-procesos.png"]'><i class="ri-zoom-in-line"></i></button>
+          </div>
+          <div class="project-body">
+            <h3>Automatización de correos (Python) + Power BI</h3>
+            <p class="muted">Scripts para envíos automáticos y dashboards dinámicos para indicadores.</p>
+            <ul class="meta">
+              <li><i class="ri-tools-line"></i> Python, Power BI, SQL</li>
+              <li><i class="ri-user-3-line"></i> Rol: Automatización y BI</li>
+              <li><i class="ri-calendar-line"></i> 2025</li>
+            </ul>
+            <details class="evidence">
+              <summary>Ver evidencias</summary>
+              <ul>
+                <li>Objetivo: distribución oportuna de reportes</li>
+                <li>Alcance: adjuntos y tableros interactivos</li>
+                <li>Resultados: ahorro de tiempo en envíos</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+        <article class="card project" data-tags="profesional">
+          <div class="project-thumb">
+            <img src="https://fimpledata.com/wp-content/uploads/2024/09/What-is-Apache-Airflow-2-1024x576.jpg" alt="DAGs en Airflow">
+            <button class="zoom" data-gallery='["https://fimpledata.com/wp-content/uploads/2024/09/What-is-Apache-Airflow-2-1024x576.jpg","https://fimpledata.com/wp-content/uploads/2024/09/What-is-Apache-Airflow-2-1024x576.jpg"]'><i class="ri-zoom-in-line"></i></button>
+          </div>
+          <div class="project-body">
+            <h3>Documentación de procesos y DAGs con Airflow</h3>
+            <p class="muted">Orquestación de pipelines, dependencias y estándares de documentación.</p>
+            <ul class="meta">
+              <li><i class="ri-tools-line"></i> Airflow, Python, SQL, Shell</li>
+              <li><i class="ri-user-3-line"></i> Rol: Documentación y DAGs</li>
+              <li><i class="ri-calendar-line"></i> 2025 (actual)</li>
+            </ul>
+            <details class="evidence">
+              <summary>Ver evidencias</summary>
+              <ul>
+                <li>Objetivo: automatizar y estandarizar procesos</li>
+                <li>Alcance: DAGs con dependencias y monitoreo</li>
+                <li>Resultados: mayor trazabilidad y control</li>
+              </ul>
+            </details>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Contacto</h2>
+      <div class="contact-grid">
+        <a class="contact-item" href="mailto:tu-correo@ejemplo.com"><i class="ri-mail-line"></i> edgarcruzmorales1@gmail.com</a>
+        <a class="contact-item" href="tel:+520000000000"><i class="ri-phone-line"></i> +52 271 124 3499</a>
+        <a class="contact-item" href="https://www.linkedin.com/" target="_blank" rel="noopener"><i class="ri-linkedin-box-line"></i> Edgar Cruz Morales</a>
+        <a class="contact-item" href="https://github.com/" target="_blank" rel="noopener"><i class="ri-github-line"></i> Edagarcm1</a>
+        <a class="contact-item" href="https://maps.app.goo.gl/" target="_blank" rel="noopener"><i class="ri-map-pin-line"></i> Veracruz, MX</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> Edgar — Portafolio de Evidencias</p>
+      <a class="top" href="#inicio" aria-label="Volver arriba"><i class="ri-arrow-up-line"></i></a>
+    </div>
+  </footer>
+
+  <div id="galleryModal" class="modal" aria-hidden="true" role="dialog" aria-label="Visor de evidencias">
+    <button class="modal-close" aria-label="Cerrar"><i class="ri-close-line"></i></button>
+    <img class="modal-img" alt="Vista ampliada"/>
+    <div class="modal-dots" aria-hidden="true"></div>
+    <button class="modal-nav prev" aria-label="Anterior"><i class="ri-arrow-left-s-line"></i></button>
+    <button class="modal-nav next" aria-label="Siguiente"><i class="ri-arrow-right-s-line"></i></button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
